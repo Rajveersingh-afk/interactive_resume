@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rajvir Singh resume</title>
+<meta name="description" content="Rajvir Singh, Systems Administrator (Networking). Work experience, projects, skills and contact.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1a24);--alt:light-dark(#f1f0f0,#122430);--tint:light-dark(#eef7f8,#0f2a31);--ink:light-dark(#14213d,#e9f1f3);--soft:light-dark(#41506b,#aec1c8);--teal:#006d77;--navy:light-dark(#14213d,#061019);--or:#fca311;--line:light-dark(#c9d9dc,#2b444d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Roboto Condensed","Arial Narrow",Arial,sans-serif;overflow-x:clip;text-align:center}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{letter-spacing:.24em;margin-right:-.24em;line-height:1.2}
+h3{font-size:30px;margin-bottom:40px}
+a{color:inherit;text-underline-offset:4px}
+.band{background:var(--teal);color:#fff;font-size:clamp(28px,4vw,36px);padding:16px;margin:0;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+.sec{padding:64px max(16px,5vw)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:fixed;top:12px;left:12px;z-index:9;text-align:left}
+nav>button{width:48px;height:48px;border:0;border-radius:50%;background:#14213d;color:#fff;padding:0;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 10px #0005;transition:.3s}
+nav>button:hover,nav>button[aria-expanded=true]{color:var(--or)}
+nav>button svg{grid-area:1/1;transition:transform .5s cubic-bezier(.3,1.3,.5,1),opacity .3s}
+nav .x{opacity:0;transform:rotate(-135deg) scale(.4)}nav>button:hover .cmp{transform:rotate(45deg)}
+nav>button[aria-expanded=true] .cmp{opacity:0;transform:rotate(180deg) scale(.4)}nav>button[aria-expanded=true] .x{opacity:1;transform:none}
+nav ul{margin-top:8px;min-width:180px;background:var(--alt);box-shadow:0 8px 20px #061a4466;visibility:hidden;opacity:0;transform:translateY(-12px) scale(.96);transform-origin:top left;transition:opacity .28s,transform .35s cubic-bezier(.2,.8,.3,1),visibility 0s .35s}
+nav ul.on{visibility:visible;opacity:1;transform:none;transition-delay:0s}
+nav li a{display:block;padding:11px 18px;font-size:21px;text-decoration:none;transition:.2s}nav li a:hover{background:#14213d;color:var(--or)}
+.hero{min-height:max(100%,460px);display:grid;place-content:center;justify-items:center;background:light-dark(#ffffff40,#0d1a24c4) url(img/bg.jpg) center 28%/cover;background-blend-mode:normal;position:relative;padding:80px 16px}
+.hero::before{content:"";position:absolute;inset:0;background:light-dark(#ffffff59,#0d1a24cc)}
+.hero>*{position:relative}h1{font-size:clamp(32px,6vw,52px)}
+.hero hr{width:min(470px,80vw);border:0;border-top:2px solid;margin:28px 0}.hero p{font-size:clamp(22px,3.4vw,32px);font-weight:600;line-height:1.3}.cta{margin-top:6px}.btn{display:inline-block;text-decoration:none}.hero .alt{background:light-dark(#fff,#122430);color:var(--ink)}.hero .alt:hover{background:#14213d;color:var(--or)}
+</style>
+<nav aria-label="Sections"><button type="button" id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg class="cmp" width="30" height="30" viewBox="0 0 30 30" fill="currentColor"><path fill-rule="evenodd" d="M23 7 18 18 7 23 12 12ZM15 13a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg><svg class="x" width="30" height="30" viewBox="0 0 30 30" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M8 8l14 14M22 8 8 22"/></svg></button>
+<ul id="links"><li><a href="#home">Home</a></li><li><a href="#profile">Profile</a></li><li><a href="#work">Work experience</a></li><li><a href="#webdev">Web dev</a></li><li><a href="#about">About me</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<header class="hero" id="home"><h1>Rajvir Singh</h1><hr><p>Systems Administrator, Networking</p><div class="cta"><a class="btn" href="mailto:rajveersinghdhanjal@gmail.com">Email me</a><a class="btn alt" href="#work">See my work</a></div></header>
+
+<style>
+#profile{background:var(--alt);font-size:22px}#profile h2{font-size:clamp(34px,5vw,44px)}
+.me{font-size:clamp(28px,4.2vw,44px);line-height:1.25;font-weight:600;max-width:20em;margin:30px auto 0;text-wrap:balance}.loc{color:var(--soft);margin-top:32px}
+.btn{font:inherit;font-size:19px;min-height:46px;padding:9px 20px;margin:28px 5px 0;border:2px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer;transition:.3s}.btn:hover{background:#14213d;border-color:#14213d;color:var(--or)}
+</style>
+<section class="sec" id="profile"><h2>PROFILE</h2><p class="me">I started in code. Now I build networks, secure them, and automate the rest.</p>
+<p class="loc">Based in Canada</p>
+<button class="btn" id="copy" type="button">Copy resume as text</button></section>
+
+<style>
+.bars{max-width:1180px;margin:auto;display:grid;gap:14px}
+details{width:54%;text-align:left}details:nth-child(even){justify-self:end}
+summary{background:var(--teal);color:#fff;font-size:24px;line-height:1.25;padding:13px 18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;transition:.4s}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;line-height:1}details[open] summary::after{content:"\2212"}
+summary:hover{background:#14213d;color:var(--or);box-shadow:5px 10px 20px #0003}
+details div{background:var(--bg);padding:18px;border:1px solid var(--line);border-top:0}details h4{font-size:19px;color:var(--soft);font-weight:500;margin-bottom:6px}
+#work+.sec{background:var(--tint)}
+.job{margin-bottom:30px}.job h4{font-size:32px;line-height:1.2}.job p{font-size:21px;color:var(--soft)}.job .did{margin-top:26px;font-size:23px;color:var(--ink)}
+@media(max-width:700px){details{width:100%}}
+</style>
+<h2 class="band" id="work">WORK EXPERIENCE</h2>
+<section class="sec"><div class="job"><h4>Systems Administrator</h4><p>Networking. February 2025 to present</p><p>Supporting 1,000+ users across Microsoft 365, Active Directory and Exchange</p><p class="did">Projects and experience</p></div><div class="bars" id="jobs">
+<details open><summary>Full cyber insurance compliance</summary><div><h4>Security</h4><p>Led the company to meeting every requirement of its cyber insurance.</p></div></details>
+<details open><summary>Company-wide MFA rollout</summary><div><h4>Security</h4><p>Rolled out multi-factor authentication to the whole company to meet cyber insurance requirements.</p></div></details>
+<details open><summary>Network infrastructure from scratch</summary><div><h4>Networking</h4><p>Designed new network infrastructure and negotiated with vendors.</p></div></details>
+<details open><summary>Server builds from scratch</summary><div><h4>Systems</h4><p>Built and deployed the servers, including a new backup server, and handled the disposition of the older one.</p></div></details>
+<details open><summary>Automation</summary><div><h4>Scripting, Exchange</h4><p>Scripts that add a custom attribute to every user missing it, so the dynamic distribution list picks them up without anyone editing accounts one by one.</p></div></details>
+<details open><summary>Backend experience</summary><div><h4>Development</h4><p>Backend development from my BCIS studies, which I bring to scripting and automation.</p></div></details>
+<details open><summary>Next: AI automation</summary><div><h4>Project to be pitched</h4><p>Moving into AI automation at work, building on the scripting I already do.</p></div></details>
+</div></section>
+
+<style>
+.fold,.fold:nth-child(even){width:100%;text-align:center}
+.fold{border-bottom:3px solid var(--bg)}
+.fold>summary{justify-content:center;flex-wrap:wrap;gap:4px 22px;text-decoration:none;position:relative;padding-inline:56px}.fold h2{font-size:inherit;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}.fold span{font-size:19px}
+.fold>summary::after{position:absolute;right:max(16px,5vw);top:50%;transform:translateY(-50%);font-size:36px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:44px 36px;max-width:1280px;margin:auto}
+.proj a{display:block;margin-bottom:16px;transition:.5s}.proj img{display:block;width:100%;aspect-ratio:2.13;object-fit:cover;object-position:top}
+.proj a:hover{transform:scale(1.06);box-shadow:5px 10px 20px #14213d99}.proj h4{font-size:23px}.proj p{color:var(--soft)}
+.fold[open] .proj{animation:drop .45s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-18px)}}
+</style>
+<details class="fold" id="webdev"><summary class="band"><h2>WEB DEV</h2><span>3 sites I built</span></summary>
+<section class="sec proj">
+<article><a href="https://reverent-brown-261e36.netlify.app/index.html"><img src="img/cafe.jpg" alt="Hotstoppers Café home page"></a><h4>Hotstoppers Café</h4><p>Academic project, University of the Fraser Valley</p><p>2020</p></article>
+<article><a href="https://rajveersingh-afk.github.io/rajveer_singh/v1/"><img src="img/resume.jpg" alt="Opening screen of the first interactive resume"></a><h4>Interactive resume, first version</h4><p>Personal project in HTML5, CSS3 and JavaScript</p><p>2021</p></article>
+<article><a href="https://rajveersingh-afk.github.io/_rickandmorty/"><img src="img/wiki.jpg" alt="Wiki search page"></a><h4>Rick and Morty wiki</h4><p>Personal project in HTML5, CSS3 and JavaScript. Uses an API to fetch data from an open-source database.</p><p>2021</p></article>
+</section></details>
+
+<style>
+#edu{background:var(--tint)}</style>
+<h2 class="band" id="about">ABOUT ME</h2>
+<section class="sec" id="edu"><h3>Education</h3><div class="bars">
+<details open><summary>University of the Fraser Valley</summary><div><h4>Abbotsford, BC. From 2020</h4><p><b>Bachelor of Computer Information Systems (BCIS) program</b><br><b>Diploma in Computer Information Systems</b></p><p>iOS app development, backend development, web development with HTML, CSS and JavaScript, object-oriented programming in C++ and Java, computer networking and security.</p></div></details>
+<details><summary>Kendriya Vidyalaya</summary><div><h4>Kumbhirgram AFS, Assam. 2018–2020</h4><p>Physics, maths and chemistry, 8.6 CGPA. Learned Python and developed academic projects under graduates of the National Institute of Technology.</p></div></details>
+<details><summary>Don Bosco HS</summary><div><h4>Silchar, Assam. 2016–2017</h4><p>Economics, statistics, business and some data science, then a switch to physics, chemistry and maths with computer science. First exposed to C++ here, and instantly passionate about programming.</p></div></details>
+<details><summary>Next: CCNP</summary><div><h4>Planned certification</h4><p>The next certification I'm going for.</p></div></details>
+</div></section>
+
+<style>
+#skills{background:var(--alt)}#sk{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:1180px;margin:auto;text-align:left}
+#sk>div{background:var(--bg);border-top:4px solid var(--teal);padding:20px 22px 24px}#sk h4{font-size:23px;margin-bottom:14px}#sk ul{display:flex;flex-wrap:wrap;gap:8px}
+#sk li{background:var(--tint);border:1px solid var(--line);padding:6px 14px;font-size:18px;transition:.3s}#sk li:hover{background:#14213d;border-color:#14213d;color:var(--or)}
+@media(max-width:700px){#sk{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="skills"><h3>Skills</h3><div id="sk"></div></section>
+
+<style>
+#contact{background:var(--teal);color:#fff;padding:36px 16px 48px}#contact h2{font-size:32px;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+#contact ul{display:grid;grid-template-columns:repeat(4,1fr);max-width:1000px;margin:34px auto 26px}
+#contact li a{display:inline-grid;justify-items:center;gap:8px;padding:8px;text-decoration:none;font-size:17px;transition:.3s}#contact a:hover{color:var(--or)}#contact .mail{font-size:21px;overflow-wrap:anywhere}
+</style>
+<footer id="contact"><h2>Contact</h2><ul>
+<li><a href="https://github.com/Rajveersingh-afk"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10 4 18l8 8M24 10l8 8-8 8M20.500 7l-5 22"/></svg>GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/rajvir-singh-9359b41b3/"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 12h28v18H4zM13 12V6h10v6M4 20h28"/></svg>LinkedIn</a></li>
+<li><a href="https://twitter.com/Rajveer42911143"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 6h28v19H17l-8 6v-6H4z"/></svg>Twitter</a></li>
+<li><a href="mailto:rajveersinghdhanjal@gmail.com"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 8h28v20H4zM4 9l14 11L32 9"/></svg>Email</a></li>
+</ul><a class="mail" href="mailto:rajveersinghdhanjal@gmail.com">rajveersinghdhanjal@gmail.com</a></footer>
+
+<script>{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
+const skills=[['Systems',['Microsoft 365','Active Directory','Exchange','Server builds']],
+['Networking and security',['Computer networking','Network design','Multi-factor authentication','Cyber insurance compliance','Vendor negotiation']],
+['Automation and backend',['Scripting','Backend development','Python','C++','C#']],
+['Web',['HTML5','CSS3','Bootstrap']]];
+$('sk').innerHTML=skills.map(([n,l])=>`<div><h4>${n}</h4><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const open=o=>{$('links').classList.toggle('on',o);$('menu').setAttribute('aria-expanded',o)};
+$('menu').addEventListener('click',()=>open(!$('links').classList.contains('on')));
+document.addEventListener('click',e=>{if(!e.target.closest('nav')||e.target.closest('#links a'))open(false)});
+let run=0;const stop=()=>{run++};
+for(const x of['wheel','touchstart','keydown'])addEventListener(x,stop,{passive:true});
+const glide=el=>{
+  const me=++run,from=scrollY,to=Math.min(from+el.getBoundingClientRect().top,document.documentElement.scrollHeight-innerHeight),d=to-from;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo({top:to,behavior:'instant'});
+  const ms=Math.min(1200,500+Math.abs(d)*.2),t0=performance.now();
+  const step=t=>{if(me!==run)return;const k=Math.min(1,Math.max(0,(t-t0)/ms)),e=k<.5?4*k*k*k:1-(2-2*k)*(2-2*k)*(2-2*k)/2;
+    scrollTo({top:from+d*e,behavior:'instant'});if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();const h=a.getAttribute('href');try{history.pushState(null,'',h)}catch{}const el=$(h.slice(1));if(el.matches('details'))el.open=true;glide(el)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
+$('copy').addEventListener('click',async()=>{
+  const x=(e,q)=>e.querySelector(q).textContent,bar=q=>all(q+' details').map(d=>`- ${x(d,'summary')} (${x(d,'h4')}). ${[...d.querySelectorAll('p')].map(p=>p.innerHTML.replace(/<br>/g,'; ').replace(/<[^>]+>/g,'')).join('. ')}`);
+  const t=['Rajvir Singh','Systems Administrator, Networking. Canada.','rajveersinghdhanjal@gmail.com','https://www.linkedin.com/in/rajvir-singh-9359b41b3/','https://github.com/Rajveersingh-afk','',document.querySelector('.me').textContent,'','WORK EXPERIENCE','Systems Administrator, Networking (February 2025 to present)','Supporting 1,000+ users across Microsoft 365, Active Directory and Exchange.',...bar('#jobs'),'','WEB DEVELOPMENT',...all('.proj article').map(a=>`- ${x(a,'h4')}, ${x(a,'p:last-child')}. ${x(a,'p')} ${a.querySelector('a').href}`),'','EDUCATION',...bar('#edu'),'','SKILLS',...skills.map(([n,l])=>`${n}: ${l.join(', ')}`)].join('\n');
+  try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch{$('copy').textContent='Copy was blocked'}
+  setTimeout(()=>$('copy').textContent='Copy resume as text',2000)});
+}</script></body></html>
